@@ -1,0 +1,31 @@
+body {
+  background-color: #111113;
+  margin: 20px;
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif Arial, Helvetica, sans-serif;
+
+}
+
+.profile-image {
+  width: 150px;
+}
+
+
+.card {
+  border: 1px dotted rgb(26, 26, 31);
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+
+  text-align: center;
+  background: hsla(240, 59%, 31%, 0.89);
+  color: #fdfcfc;
+  border-bottom: 4px solid #5b1da7;
+  justify-content: space-around;
+
+}
+
+.border-blue {
+  border: 1px solid rgb(71, 71, 129);
+}
